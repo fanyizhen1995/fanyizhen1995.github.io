@@ -7,12 +7,12 @@
   
   <title>在 DGX Spark 上部署 Qwen3.8-27B：能用，但不够好用 | fyz 的个人草稿箱</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="description" content="一、引子：128 GB 统一内存下的选型尴尬对于 NVIDIA DGX Spark 这台机器来说，它的 128 GB LPDDR5x 统一内存结构，从一开始就框定了它在模型部署上能走的路线 [1][2]。">
+  <meta name="description" content="本文首发于微信公众号：在 DGX Spark 上部署 Qwen3.8-27B：能用，但不够好用；同步收录于 ai infra 知识地图索引。  一、引子：128 GB 统一内存下的选型尴尬对于 NVIDIA DGX Spark 这台机器来说，它的 128 GB LPDDR5x 统一内存结构，从一开始就框定了它在模型部署上能走的路线 [1][2]。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="在 DGX Spark 上部署 Qwen3.8-27B：能用，但不够好用">
 <meta property="og:url" content="https://fanyizhen1995.github.io/2026/12/07/dgx-spark-qwen-27b/index.html">
 <meta property="og:site_name" content="fyz 的个人草稿箱">
-<meta property="og:description" content="一、引子：128 GB 统一内存下的选型尴尬对于 NVIDIA DGX Spark 这台机器来说，它的 128 GB LPDDR5x 统一内存结构，从一开始就框定了它在模型部署上能走的路线 [1][2]。">
+<meta property="og:description" content="本文首发于微信公众号：在 DGX Spark 上部署 Qwen3.8-27B：能用，但不够好用；同步收录于 ai infra 知识地图索引。  一、引子：128 GB 统一内存下的选型尴尬对于 NVIDIA DGX Spark 这台机器来说，它的 128 GB LPDDR5x 统一内存结构，从一开始就框定了它在模型部署上能走的路线 [1][2]。">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://fanyizhen1995.github.io/2026/12/07/dgx-spark-qwen-27b/fig0-dgx-spark-arch.png">
 <meta property="og:image" content="https://fanyizhen1995.github.io/2026/12/07/dgx-spark-qwen-27b/fig1-models-tried.png">
@@ -29,7 +29,7 @@
 <meta property="og:image" content="https://fanyizhen1995.github.io/2026/12/07/dgx-spark-qwen-27b/fig9-agent-review-loop.png">
 <meta property="og:image" content="https://fanyizhen1995.github.io/2026/12/07/dgx-spark-qwen-27b/fig8-reasoning-language.png">
 <meta property="article:published_time" content="2026-12-07T13:15:00.000Z">
-<meta property="article:modified_time" content="2026-12-07T13:15:51.550Z">
+<meta property="article:modified_time" content="2026-12-08T01:16:44.199Z">
 <meta property="article:author" content="Yizhen FAN">
 <meta property="article:tag" content="dgx-spark">
 <meta property="article:tag" content="sglang">
@@ -109,7 +109,10 @@
     
     <div class="article-entry" itemprop="articleBody">
       
-        <h2 id="一、引子：128-GB-统一内存下的选型尴尬"><a href="#一、引子：128-GB-统一内存下的选型尴尬" class="headerlink" title="一、引子：128 GB 统一内存下的选型尴尬"></a>一、引子：128 GB 统一内存下的选型尴尬</h2><p>对于 NVIDIA DGX Spark 这台机器来说，它的 <strong>128 GB LPDDR5x 统一内存</strong>结构，从一开始就框定了它在模型部署上能走的路线 [1][2]。</p>
+        <blockquote>
+<p>本文首发于微信公众号：<a target="_blank" rel="noopener" href="https://mp.weixin.qq.com/s/KH9HBCCIc8xqHjnv1NgSSg">在 DGX Spark 上部署 Qwen3.8-27B：能用，但不够好用</a>；同步收录于 <a href="/2025/10/28/ai-infra-index/" title="ai infra 知识地图索引">ai infra 知识地图索引</a>。</p>
+</blockquote>
+<h2 id="一、引子：128-GB-统一内存下的选型尴尬"><a href="#一、引子：128-GB-统一内存下的选型尴尬" class="headerlink" title="一、引子：128 GB 统一内存下的选型尴尬"></a>一、引子：128 GB 统一内存下的选型尴尬</h2><p>对于 NVIDIA DGX Spark 这台机器来说，它的 <strong>128 GB LPDDR5x 统一内存</strong>结构，从一开始就框定了它在模型部署上能走的路线 [1][2]。</p>
 <span id="more"></span>
 
 <p><img src="/2026/12/07/dgx-spark-qwen-27b/fig0-dgx-spark-arch.png" alt="NVIDIA DGX Spark 架构与内存带宽定位"></p>
@@ -377,7 +380,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://fanyizhen1995.github.io/2026/12/07/dgx-spark-qwen-27b/" data-id="cmxdanxko000cfpp02iq8cgxp" class="article-share-link">Share</a>
+      <a data-url="https://fanyizhen1995.github.io/2026/12/07/dgx-spark-qwen-27b/" data-id="cmxe0eok6000axop0afiwfuk9" class="article-share-link">Share</a>
       
         <a href="https://fanyizhen1995.github.io/2026/12/07/dgx-spark-qwen-27b/#gitalk_container" class="article-comment-link">Comments</a>
       
